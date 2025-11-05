@@ -12,7 +12,7 @@ require (
 	github.com/coreos/go-systemd/v22 v22.0.0
 	github.com/docker/go-events v0.0.0-20190806004212-e31b211e4f1c // indirect
 	github.com/google/go-cmp v0.4.0 // indirect
-	github.com/opencontainers/image-spec v1.0.1 // indirect
+	github.com/opencontainers/image-spec v1.0.2 // indirect
 	github.com/opencontainers/runc v1.0.0-rc9.0.20200306155504-fc5759cf4fcf // indirect
 	github.com/pkg/errors v0.9.1
 	go.etcd.io/bbolt v1.3.3 // indirect
